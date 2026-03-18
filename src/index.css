@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #0f62fe;
+  --color-bg-gray: #f4f4f4;
+  --color-surface: #ffffff;
+  --color-status-green: #24a148;
+  --color-status-red: #da1e28;
+  --color-text-main: #161616;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-gray text-text-main font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
